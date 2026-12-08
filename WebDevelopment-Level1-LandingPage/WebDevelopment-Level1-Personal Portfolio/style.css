@@ -1,0 +1,105 @@
+
+/* Basic Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Home Section */
+header {
+    background-color: #0077b6;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* All Sections */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h2 {
+    color: #0077b6;
+    margin-bottom: 20px;
+}
+
+/* Skills Section */
+.skills span {
+    display: inline-block;
+    background-color: #0077b6;
+    color: white;
+    padding: 12px;
+    margin: 8px;
+    border-radius: 5px;
+}
+
+/* Projects Section */
+.project {
+    background-color: white;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px #ccc;
+}
+
+.project a {
+    color: #0077b6;
+}
+
+/* Contact Section */
+#contact {
+    background-color: #e0f2fe;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
