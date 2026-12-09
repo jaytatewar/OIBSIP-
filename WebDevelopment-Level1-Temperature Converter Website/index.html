@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tempora | Temperature Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="main-container">
+
+        <header class="navbar">
+            <div class="logo">
+                <span class="logo-icon">🌡️</span>
+                <span>Tempora</span>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                Temperature Converter
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-tag">SMART TEMPERATURE TOOL</div>
+
+            <h1>
+                Convert Temperature.
+                <span>Simply & Instantly.</span>
+            </h1>
+
+            <p>
+                An easy and accurate way to convert temperatures
+                between Celsius, Fahrenheit and Kelvin.
+            </p>
+        </section>
+
+        <section class="converter-card">
+
+            <div class="card-heading">
+                <div>
+                    <h2>Temperature Converter</h2>
+                    <p>Enter a value and choose your unit</p>
+                </div>
+
+                <div class="card-icon">❄️</div>
+            </div>
+
+            <div class="input-section">
+
+                <label for="temperature">Temperature Value</label>
+
+                <input
+                    type="text"
+                    id="temperature"
+                    inputmode="decimal"
+                    placeholder="e.g. 25"
+                    autocomplete="off"
+                >
+
+                <label for="unit">Convert From</label>
+
+                <select id="unit">
+                    <option value="C">Celsius (°C)</option>
+                    <option value="F">Fahrenheit (°F)</option>
+                    <option value="K">Kelvin (K)</option>
+                </select>
+
+            </div>
+
+            <div class="quick-values">
+                <span>Quick examples:</span>
+
+                <button class="quick-btn" data-value="0">0°</button>
+                <button class="quick-btn" data-value="25">25°</button>
+                <button class="quick-btn" data-value="100">100°</button>
+            </div>
+
+            <div class="actions">
+                <button id="convertBtn" class="convert-btn">
+                    Convert Temperature
+                    <span>→</span>
+                </button>
+
+                <button id="clearBtn" class="clear-btn">
+                    Clear
+                </button>
+            </div>
+
+            <div id="error" class="error-message" role="alert"></div>
+
+            <div class="results-section">
+
+                <div class="results-heading">
+                    <h3>Conversion Results</h3>
+                    <span>All units</span>
+                </div>
+
+                <div class="results-grid">
+
+                    <div class="result-card celsius-card">
+                        <div class="result-icon">🌡️</div>
+                        <p>Celsius</p>
+                        <h2 id="celsius">--</h2>
+                        <span>°C</span>
+                    </div>
+
+                    <div class="result-card fahrenheit-card">
+                        <div class="result-icon">🔥</div>
+                        <p>Fahrenheit</p>
+                        <h2 id="fahrenheit">--</h2>
+                        <span>°F</span>
+                    </div>
+
+                    <div class="result-card kelvin-card">
+                        <div class="result-icon">❄️</div>
+                        <p>Kelvin</p>
+                        <h2 id="kelvin">--</h2>
+                        <span>K</span>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="info-box">
+                <span>💡</span>
+                <p>
+                    <strong>Did you know?</strong>
+                    Absolute zero is 0 Kelvin or -273.15°C,
+                    the lowest possible temperature.
+                </p>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Designed with ❤️ using HTML, CSS & JavaScript</p>
+            <p class="copyright">OIBSIP Web Development Internship · Task 3</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
