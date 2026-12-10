@@ -1,1 +1,240 @@
-WebDevelopment-Level1-Personal Portfolio
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jay Vinod Tatewar - IT Engineering Student and Web Developer Portfolio">
+    <title>Jay Vinod Tatewar | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Jay<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-contact">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="intro">HELLO, I'M</p>
+                    <h1>Jay Vinod <span>Tatewar</span></h1>
+
+                    <h2>IT Engineering Student & Aspiring Developer</h2>
+
+                    <p class="hero-description">
+                        I am passionate about technology, web development
+                        and cybersecurity. I enjoy learning new skills
+                        and creating useful digital solutions.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary-btn">View My Work</a>
+                        <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="profile-circle">
+                        <span>JT</span>
+                    </div>
+                    <div class="image-label">IT STUDENT • DEVELOPER</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <p class="section-tag">GET TO KNOW ME</p>
+                <h2 class="section-title">About <span>Me</span></h2>
+
+                <div class="about-card">
+                    <p>
+                        My name is Jay Vinod Tatewar, and I am a Third Year
+                        Information Technology Engineering student at
+                        Zeal College of Engineering and Research.
+                    </p>
+
+                    <p>
+                        I am interested in web development, programming
+                        and cybersecurity. I enjoy solving problems,
+                        exploring new technologies and building projects
+                        that improve my practical knowledge.
+                    </p>
+
+                    <p>
+                        My goal is to become a skilled IT professional
+                        and continuously grow through learning and
+                        real-world experience.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="section skills-section" id="skills">
+            <div class="container">
+                <p class="section-tag">WHAT I KNOW</p>
+                <h2 class="section-title">My <span>Skills</span></h2>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">🌐</div>
+                        <h3>HTML5</h3>
+                        <p>Web page structure</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🎨</div>
+                        <h3>CSS3</h3>
+                        <p>Styling and responsive design</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">⚡</div>
+                        <h3>JavaScript</h3>
+                        <p>Interactive web development</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">☕</div>
+                        <h3>Java</h3>
+                        <p>Programming fundamentals</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🐍</div>
+                        <h3>Python</h3>
+                        <p>Programming and data analysis</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-icon">🗄️</div>
+                        <h3>SQL</h3>
+                        <p>Database management</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <p class="section-tag">MY RECENT WORK</p>
+                <h2 class="section-title">My <span>Projects</span></h2>
+
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <div class="project-number">01</div>
+                        <h3>MealHop – Food Platform</h3>
+                        <p>
+                            A food discovery and meal payment platform
+                            concept that connects students with multiple
+                            verified mess services.
+                        </p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Java</span>
+                        </div>
+                        <a href="https://github.com/" target="_blank"
+                           rel="noopener noreferrer" class="project-link">
+                            GitHub Repository ↗
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-number">02</div>
+                        <h3>Temperature Converter</h3>
+                        <p>
+                            A responsive temperature conversion website
+                            that converts values between Celsius,
+                            Fahrenheit and Kelvin.
+                        </p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://github.com/" target="_blank"
+                           rel="noopener noreferrer" class="project-link">
+                            GitHub Repository ↗
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <p class="section-tag">LET'S CONNECT</p>
+                <h2 class="section-title">Contact <span>Me</span></h2>
+
+                <div class="contact-card">
+                    <h3>Have a project or opportunity?</h3>
+                    <p>
+                        Feel free to contact me. I would be happy
+                        to connect and discuss new opportunities.
+                    </p>
+
+                    <a href="mailto:your-email@example.com" class="btn primary-btn">
+                        Send Me an Email
+                    </a>
+
+                    <div class="contact-details">
+                        <p><strong>Name:</strong> Jay Vinod Tatewar</p>
+                        <p><strong>Email:</strong> your-email@example.com</p>
+                        <p><strong>College:</strong> Zeal College of Engineering and Research</p>
+                    </div>
+
+                    <div class="social-links contact-social">
+                        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Jay Vinod Tatewar. All Rights Reserved.</p>
+            <a href="#home">Back to Top ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

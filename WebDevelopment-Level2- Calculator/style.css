@@ -1,0 +1,165 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page design */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Calculator box */
+.calculator {
+    width: 100%;
+    max-width: 350px;
+
+    background: #1e293b;
+    padding: 25px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Heading */
+h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #94a3b8;
+    text-align: center;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* Display screen */
+.display {
+    background: #0f172a;
+    color: white;
+
+    padding: 15px;
+    border-radius: 10px;
+
+    text-align: right;
+    margin-bottom: 20px;
+
+    min-height: 85px;
+    overflow: hidden;
+}
+
+#previousDisplay {
+    color: #94a3b8;
+    font-size: 15px;
+    min-height: 22px;
+}
+
+#currentDisplay {
+    font-size: 32px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* Buttons using CSS Grid */
+.buttons {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+}
+
+/* Common button design */
+button {
+    height: 60px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #334155;
+    color: white;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Button hover effect */
+button:hover {
+    background: #475569;
+    transform: scale(1.04);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* Operator buttons */
+.operator {
+    background: #2563eb;
+}
+
+.operator:hover {
+    background: #1d4ed8;
+}
+
+/* Clear button */
+.clear {
+    background: #dc2626;
+}
+
+.clear:hover {
+    background: #b91c1c;
+}
+
+/* Equal button */
+.equal {
+    background: #16a34a;
+    grid-row: span 2;
+    height: auto;
+}
+
+.equal:hover {
+    background: #15803d;
+}
+
+/* Zero button */
+.zero {
+    grid-column: span 2;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 11px;
+    margin-top: 20px;
+}
+
+/* Mobile screen */
+@media (max-width: 400px) {
+    .calculator {
+        padding: 18px;
+    }
+
+    button {
+        height: 55px;
+        font-size: 18px;
+    }
+}
