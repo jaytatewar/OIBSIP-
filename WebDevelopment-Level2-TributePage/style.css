@@ -1,0 +1,662 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffaf0;
+    color: #34251c;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.header {
+    background: #29160f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid #c78b35;
+}
+
+.navbar {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fffaf0;
+    font-family: 'Cinzel', serif;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #e7a944;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #f9ead1;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f5bd61;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    background:
+        linear-gradient(120deg, #29160f, #5b2919);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 80% 50%,
+            rgba(223, 153, 57, 0.23),
+            transparent 40%
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+.hero-tag {
+    color: #f2bd64;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    color: #fff6e8;
+    font-family: 'Cinzel', serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    display: block;
+    color: #f2bd64;
+}
+
+.hero-line {
+    width: 100px;
+    height: 4px;
+    background: #e3a343;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    max-width: 540px;
+    color: #f0ddc3;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #e3a343;
+    color: #29160f;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: #ffd18a;
+    transform: translateY(-3px);
+}
+
+.hero-years {
+    margin-top: 25px;
+    color: #e9c58f;
+    letter-spacing: 4px;
+    font-size: 14px;
+}
+
+.hero-image {
+    width: 350px;
+    height: 450px;
+    flex-shrink: 0;
+    border: 5px solid #d69b48;
+    border-radius: 180px 180px 15px 15px;
+    overflow: hidden;
+    background: #f0dfc3;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =========================
+   INTRODUCTION STRIP
+========================= */
+
+.intro-strip {
+    background: #e4a94e;
+    padding: 28px 0;
+}
+
+.intro-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    gap: 20px;
+}
+
+.intro-content h3 {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    color: #29160f;
+}
+
+.intro-content p {
+    font-size: 13px;
+    color: #4b2b16;
+}
+
+
+/* =========================
+   SECTION HEADINGS
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-tag {
+    color: #b77627;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.section-heading h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 37px;
+    color: #452518;
+    margin-top: 10px;
+}
+
+.section-heading h2 span {
+    color: #b77627;
+}
+
+.heading-line {
+    width: 75px;
+    height: 3px;
+    background: #d99b42;
+    margin: 18px auto 0;
+}
+
+
+/* =========================
+   BIOGRAPHY
+========================= */
+
+.biography {
+    background: #fffaf0;
+}
+
+.biography-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.bio-image {
+    height: 450px;
+    overflow: hidden;
+    border: 7px solid #e9c58f;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(72, 40, 20, 0.12);
+}
+
+.bio-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.bio-text p {
+    color: #655143;
+    font-size: 14px;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+
+/* =========================
+   ACHIEVEMENTS
+========================= */
+
+.achievements {
+    background: #f1e3ca;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.achievement-card {
+    background: #fffaf0;
+    padding: 28px;
+    border: 1px solid #e3c89e;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.achievement-card:hover {
+    transform: translateY(-7px);
+    border-color: #bd802f;
+    box-shadow: 0 10px 25px rgba(70, 40, 20, 0.1);
+}
+
+.achievement-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.achievement-card h3 {
+    color: #60351e;
+    font-family: 'Cinzel', serif;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.achievement-card p {
+    color: #75604e;
+    font-size: 13px;
+}
+
+
+/* =========================
+   TIMELINE
+========================= */
+
+.timeline-section {
+    background: #fffaf0;
+}
+
+.timeline {
+    max-width: 800px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 95px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: #d49a43;
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 45px;
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.timeline-year {
+    color: #a56822;
+    font-family: 'Cinzel', serif;
+    font-size: 20px;
+    font-weight: 800;
+    text-align: right;
+}
+
+.timeline-content {
+    background: #f4e8d3;
+    border-left: 4px solid #bd802f;
+    padding: 20px 25px;
+    border-radius: 7px;
+    position: relative;
+}
+
+.timeline-content::before {
+    content: "";
+    position: absolute;
+    left: -57px;
+    top: 22px;
+    width: 17px;
+    height: 17px;
+    background: #a76c28;
+    border: 4px solid #fffaf0;
+    border-radius: 50%;
+}
+
+.timeline-content h3 {
+    color: #56321f;
+    font-family: 'Cinzel', serif;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.timeline-content p {
+    color: #715c49;
+    font-size: 13px;
+}
+
+
+/* =========================
+   QUOTE SECTION
+========================= */
+
+.quote-section {
+    background: #382016;
+    padding: 90px 0;
+    text-align: center;
+}
+
+.quote-content {
+    max-width: 900px;
+}
+
+.quote-section .section-tag {
+    color: #e9b35e;
+}
+
+.quote-symbol {
+    font-family: Georgia, serif;
+    color: #e9b35e;
+    font-size: 90px;
+    height: 75px;
+}
+
+.quote-section h2 {
+    color: #fff0d5;
+    font-family: 'Cinzel', serif;
+    font-size: 25px;
+    line-height: 1.9;
+    margin: 20px 0;
+}
+
+.quote-divider {
+    width: 90px;
+    height: 3px;
+    background: #d99b42;
+    margin: 25px auto;
+}
+
+.quote-translation {
+    color: #ead7bb;
+    font-size: 15px;
+    font-style: italic;
+}
+
+.quote-author {
+    color: #e9b35e;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+
+/* =========================
+   FINAL TRIBUTE
+========================= */
+
+.final-tribute {
+    background: #e8b15b;
+    text-align: center;
+    padding: 65px 0;
+}
+
+.final-tribute h2 {
+    color: #392016;
+    font-family: 'Cinzel', serif;
+    font-size: 32px;
+}
+
+.final-tribute p {
+    color: #56341e;
+    margin: 15px 0;
+}
+
+.final-tribute h3 {
+    color: #6d2b13;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    background: #29160f;
+    color: #f0ddc3;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.footer p {
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.footer a {
+    display: inline-block;
+    color: #e9b35e;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 850px) {
+
+    .hero-content {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 0;
+    }
+
+    .hero-line {
+        margin: 20px auto;
+    }
+
+    .hero-image {
+        width: 270px;
+        height: 350px;
+    }
+
+    .biography-content {
+        grid-template-columns: 1fr;
+    }
+
+    .bio-image {
+        max-width: 400px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .achievement-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #29160f;
+        padding: 25px;
+        flex-direction: column;
+        gap: 20px;
+        border-top: 1px solid #6b4325;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .intro-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .timeline::before {
+        left: 72px;
+    }
+
+    .timeline-item {
+        grid-template-columns: 60px 1fr;
+        gap: 30px;
+    }
+
+    .timeline-year {
+        font-size: 16px;
+    }
+
+    .timeline-content {
+        padding: 17px;
+    }
+
+    .timeline-content::before {
+        left: -43px;
+    }
+
+    .quote-section h2 {
+        font-size: 19px;
+    }
+
+    .final-tribute h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-image {
+        width: 230px;
+        height: 310px;
+    }
+
+    .timeline-item {
+        gap: 20px;
+    }
+
+    .timeline::before {
+        left: 65px;
+    }
+
+    .timeline-content::before {
+        left: -38px;
+    }
+
+}
