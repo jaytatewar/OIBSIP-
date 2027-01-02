@@ -1,0 +1,44 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - SecureLogin</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <h1>Create Account</h1>
+            <p class="subtitle">Register to get started</p>
+
+            <form id="registerForm">
+                <label for="username">Username</label>
+                <input type="text" id="username"
+                       placeholder="Enter username" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password"
+                       placeholder="Minimum 8 characters" required>
+
+                <button type="submit">Register</button>
+            </form>
+
+            <p id="message" class="message"></p>
+
+            <p class="switch-link">
+                Already have an account?
+                <a href="login.html">Login here</a>
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>

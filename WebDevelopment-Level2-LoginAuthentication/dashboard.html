@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SecureLogin</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="auth.js" defer></script>
+</head>
+<body>
+
+    <div class="dashboard">
+        <div class="dashboard-header">
+            <h1>SecureLogin</h1>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+
+        <div class="welcome-card">
+            <h2>Welcome, <span id="userName"></span>!</h2>
+            <p>You have successfully logged in.</p>
+            <p>This is your protected dashboard.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>Account Status</h3>
+            <p class="status">Active</p>
+            <p>Your login session is currently active.</p>
+        </div>
+    </div>
+
+</body>
+</html>
